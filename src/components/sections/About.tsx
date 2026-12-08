@@ -7,8 +7,9 @@ import { Database, LineChart, Brain, Code2, User } from "lucide-react";
 
 export function About() {
   const skillCategories = [
-    { category: "Programming", skills: ["Java", "Python", "SQL"] },
-    { category: "Frontend", skills: ["HTML", "CSS"] },
+    { category: "Programming", skills: ["Python", "SQL"] },
+    { category: "AI & Machine Learning", skills: ["Machine Learning", "Deep Learning"] },
+    { category: "Computer Vision", skills: ["OpenCV", "YOLOv8"] },
     { category: "Libraries", skills: ["Pandas", "NumPy", "Scikit-learn", "Matplotlib", "Seaborn"] },
     { category: "Data Analysis", skills: ["Data Cleaning", "Data Preprocessing", "Exploratory Data Analysis (EDA)"] },
     { category: "Data Visualization", skills: ["Power BI", "Excel Dashboards"] },
@@ -25,9 +26,9 @@ export function About() {
   return (
     <section className="py-24 relative" id="about">
       <div className="container mx-auto px-6">
-        <SectionHeading 
-          title="About Me" 
-          subtitle="Aspiring Software Developer and Data Analyst Passionate About Continuous Learning and Building Intelligent Solutions."
+        <SectionHeading
+          title="About Me"
+          subtitle="Artificial Intelligence & Data Science Student | Passionate About AI Machine Learning & Data Analytics"
         />
 
         <div className="grid lg:grid-cols-12 gap-12 items-start max-w-6xl mx-auto">
@@ -43,7 +44,7 @@ export function About() {
                 <User size={24} />
               </div>
               <p className="text-muted-foreground leading-relaxed text-base">
-                Final-year B.Tech student in Artificial Intelligence and Data Science with hands-on experience in data analysis and machine learning through internships and academic projects. Passionate about continuous learning and seeking opportunities in Software Development and Data Analytics.
+                I am an Artificial Intelligence and Data Science undergraduate passionate about exploring emerging technologies and solving real-world problems through data and intelligent systems. I have gained practical exposure through internships and academic projects involving Machine Learning, Computer Vision, and Data Analytics. I enjoy learning new technologies, developing my technical skills, and building practical solutions through hands-on experience. I am particularly interested in exploring Large Language Models, AI Agents, and AI-powered applications.
               </p>
             </GlassCard>
 
@@ -88,7 +89,7 @@ export function About() {
                     <h4 className="text-sm font-semibold text-primary/80 mb-3 uppercase tracking-wider">{cat.category}</h4>
                     <div className="flex flex-wrap gap-2">
                       {cat.skills.map((skill, sIndex) => (
-                        <motion.div 
+                        <motion.div
                           key={skill}
                           initial={{ opacity: 0, scale: 0.8 }}
                           whileInView={{ opacity: 1, scale: 1 }}

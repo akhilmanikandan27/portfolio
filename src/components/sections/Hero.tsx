@@ -13,9 +13,9 @@ export function Hero() {
   const [loopNum, setLoopNum] = useState(0);
 
   const words = [
-    "Passionate About Software Development and Data Analytics",
-    "Continuously learning and building practical solutions with technology.",
-    "Turning Data into Meaningful Insights"
+    "Aspiring AI & Data Science Developer",
+    "Passionate About Machine Learning and Data Analytics",
+    "Continuously Learning and Building Practical AI Solutions"
   ];
 
   useEffect(() => {
@@ -71,7 +71,7 @@ export function Hero() {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="inline-block px-4 py-1.5 mb-4 rounded-full border border-primary/30 glass text-sm font-medium"
           >
-            Aspiring Software Developer & Data Analyst
+            Aspiring AI & Data Science Professional
           </motion.div>
 
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tight">
@@ -90,7 +90,7 @@ export function Hero() {
           </div>
 
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto leading-relaxed">
-            Aspiring Software Developer and Data Analyst passionate about continuous learning and leveraging data and technology to solve real-world problems.
+            Passionate about Artificial Intelligence, Machine Learning, and Data Analytics. I enjoy exploring new technologies, learning continuously, and building practical solutions to real-world problems through data and technology.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
